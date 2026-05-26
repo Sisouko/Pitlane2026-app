@@ -1,0 +1,197 @@
+.race-card {
+  position: relative;
+  background: var(--bg-primary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+  overflow: hidden;
+}
+
+.race-card:hover {
+  border-color: rgba(255, 195, 0, 0.45);
+}
+
+.race-card--next {
+  background: #c91818;
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.race-card--next:hover {
+  border-color: rgba(255, 255, 255, 0.75);
+}
+
+.race-card--next .race-chip {
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--text-primary);
+}
+
+.race-card--next .race-name,
+.race-card--next .race-dates {
+  color: var(--text-primary);
+}
+
+.race-card--next .race-circuit {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.race-card--next .race-bookmark-svg path {
+  stroke: rgba(255, 255, 255, 0.85);
+}
+
+.race-card--next .race-track-mini path {
+  stroke: rgba(255, 255, 255, 0.55);
+}
+
+.race-card-next-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: var(--text-primary);
+  color: #c91818;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 5px 10px;
+  border-radius: 999px;
+  text-transform: uppercase;
+}
+
+.race-card-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.race-chip {
+  background: var(--bg-secondary);
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+}
+
+.race-card-action {
+  display: flex;
+  align-items: center;
+}
+
+.race-bookmark-svg path {
+  stroke: var(--text-muted);
+}
+
+.race-remove-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  color: var(--text-muted);
+  border-radius: 6px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.race-remove-btn:hover {
+  color: #ff4d4f;
+}
+
+.race-remove-btn:active {
+  color: #d9363e;
+}
+
+.race-card-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.race-flag {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.race-name {
+  line-height: 1.2;
+}
+
+.race-circuit {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.35;
+}
+
+.race-card-row--bottom {
+  margin-top: 12px;
+  align-items: center;
+}
+
+.race-dates {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.race-card--next .race-dates {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.race-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.race-pill {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-width: 1px;
+  border-style: solid;
+}
+
+.race-pill--sprint {
+  background: rgba(255, 195, 0, 0.12);
+  border-color: rgba(255, 195, 0, 0.35);
+  color: var(--highlight);
+}
+
+.race-pill--new {
+  background: rgba(29, 158, 117, 0.12);
+  border-color: rgba(29, 158, 117, 0.35);
+  color: #1d9e75;
+}
+
+.race-card--next .race-pill--sprint {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.45);
+  color: var(--text-primary);
+}
+
+.race-card--next .race-pill--new {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.45);
+  color: #b8f6d9;
+}
+
+.race-track-mini {
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+  width: 64px;
+  height: 40px;
+  pointer-events: none;
+  opacity: 0.9;
+}
